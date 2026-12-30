@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "For Lokkhi",
+      "hasCanvas": false,
+      "bodyTextLen": 109,
+      "bodyTextHash": "d350875f2b6a760e6c5e7d35317643df17f3a8352fac14ff30e5158163d2457d",
+      "bodyTextPrefix": "প্রিয় লক্ষ্মী পূর্ণা তুমি কোন ফুল? আমার চোখে ভাসলো শুধু তুমি। চি",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "For Lokkhi",
+      "hasCanvas": false,
+      "bodyTextLen": 109,
+      "bodyTextHash": "d350875f2b6a760e6c5e7d35317643df17f3a8352fac14ff30e5158163d2457d",
+      "bodyTextPrefix": "প্রিয় লক্ষ্মী পূর্ণা তুমি কোন ফুল? আমার চোখে ভাসলো শুধু তুমি। চি",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

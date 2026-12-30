@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "For Lokkhi",
+      "hasCanvas": false,
+      "bodyTextLen": 102,
+      "bodyTextHash": "bc9f20b1c54da777ef8f729f1f4efaa529f5254912db88c6c59d259f84046072",
+      "bodyTextPrefix": "অলির চিঠি শুধু তোমার জন্য, পূর্ণা লক্ষ্মী তুমি কোন ফুল? আমার চোখ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "For Lokkhi",
+      "hasCanvas": false,
+      "bodyTextLen": 102,
+      "bodyTextHash": "bc9f20b1c54da777ef8f729f1f4efaa529f5254912db88c6c59d259f84046072",
+      "bodyTextPrefix": "অলির চিঠি শুধু তোমার জন্য, পূর্ণা লক্ষ্মী তুমি কোন ফুল? আমার চোখ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
